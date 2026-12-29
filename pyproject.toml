@@ -15,11 +15,11 @@ dependencies = [
 codedrift = "codedrift.cli:main"
 
 [project.optional-dependencies]
-mcp = ["mcp>=1.0"]
+mcp = ["mcp>=1.0,<2"]
 memory = ["sentence-transformers>=2.0", "numpy>=1.24"]
 redact = ["onnxruntime>=1.18", "tokenizers>=0.19", "huggingface_hub>=0.24", "numpy>=1.24"]
 dashboard = ["fastapi>=0.110", "uvicorn[standard]>=0.29"]
-all = ["mcp>=1.0", "sentence-transformers>=2.0", "numpy>=1.24", "onnxruntime>=1.18", "tokenizers>=0.19", "huggingface_hub>=0.24", "fastapi>=0.110", "uvicorn[standard]>=0.29"]
+all = ["mcp>=1.0,<2", "sentence-transformers>=2.0", "numpy>=1.24", "onnxruntime>=1.18", "tokenizers>=0.19", "huggingface_hub>=0.24", "fastapi>=0.110", "uvicorn[standard]>=0.29"]
 dev = ["pytest>=7.0", "pytest-cov"]
 
 [build-system]
